@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SafeSteps – Safe Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="wrapper">
+    <div class="brand">
+      <img src="logo.png" alt="SafeSteps logo" class="logo-img">
+      <span>SafeSteps</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="map.html">Safe Map</a>
+      <a href="report.html">Report Area</a>
+      <a href="sos.html">SOS</a>
+      <a href="survey.html">Survey</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrapper">
+    <h1 class="page-title">Cork Safety Map</h1>
+    <p class="page-intro">
+      This interactive map highlights locations in Cork that have been identified as safe or unsafe.
+      Green markers show safer locations; red markers indicate areas where users have reported feeling unsafe.
+      The map is updated based on community feedback.
+    </p>
+
+    <div class="embed-container">
+      <iframe 
+        src="https://www.google.com/maps/d/embed?mid=1HEqwOZGRCaTB39zxM5g1DZAzmqZJ9YE&ll=51.899669581784224%2C-8.466956923599826&z=13"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="footer-note">
+      Note: This is a prototype. Locations are based on limited test data and should not be treated as official safety information.
+    </p>
+  </div>
+</main>
+</body>
+</html>

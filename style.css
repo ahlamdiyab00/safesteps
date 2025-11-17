@@ -1,0 +1,222 @@
+:root {
+  --navy: #0b2545;
+  --navy-dark: #081729;
+  --beige: #f4efe6;
+  --text: #222222;
+  --muted: #555555;
+  --button-text: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--beige);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Header / nav */
+
+header {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+header .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: var(--navy);
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* General page layout */
+
+main .wrapper {
+  padding-block: 2.5rem;
+}
+
+/* Hero section (home) */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 1.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero-text {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.hero-list {
+  margin-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Header logo image */
+
+.logo-img {
+  height: 36px;
+  width: auto;
+}
+
+/* Big logo on home hero */
+
+.hero-logo {
+  width: 220px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+
+/* Buttons */
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--button-text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+}
+
+.button.secondary {
+  background: var(--navy-dark);
+}
+
+.button:hover {
+  filter: brightness(1.05);
+}
+
+/* Page headings */
+
+.page-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.page-intro {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Map + iframe containers */
+
+.embed-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+.embed-container iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Simple content sections */
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.section ul {
+  margin-left: 1rem;
+}
+
+/* Footnote */
+
+.footer-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 1.5rem;
+}
+
+/* Mobile */
+
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  header .wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 0.75rem;
+  }
+}
